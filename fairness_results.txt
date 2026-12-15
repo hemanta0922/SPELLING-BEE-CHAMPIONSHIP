@@ -1,0 +1,92 @@
+
+FAIRNESS ANALYSIS   contestants = 16   bracket slots = 16   trials = 20000   rng seed = 2026
+
+Seeding        Seed1%    TopQ%   S1&S2% MeanChamp   MeritR    Sched HalfImb%   LeftT%
+-------------------------------------------------------------------------------------
+Sequential      31.54    62.12     0.00      4.36    0.095    0.067    47.06    81.66
+Random          37.83    78.36    12.59      3.04    0.459    0.531    11.24    49.87
+Standard        41.75    85.13    28.54      2.58    0.636    1.000     0.00    57.66
+Segregated      37.38    72.50     0.00      3.72    0.253    0.467    47.06    82.64
+
+Title probability (%) by seed:
+Seeding           #1      #2      #3      #4      #5      #6      #7      #8
+----------------------------------------------------------------------------
+Sequential     31.54   13.53   10.75    6.30    7.54    5.13    4.17    2.71
+Random         37.83   19.27   12.79    8.46    6.13    4.57    3.29    2.42
+Standard       41.75   22.02   13.18    8.18    5.13    3.70    2.23    1.40
+Segregated     37.38   18.27   10.62    6.22    4.11    2.79    1.92    1.33
+
+Legend: Seed1% = top seed wins title; TopQ% = champion is in the top quarter of seeds;
+S1&S2% = seeds 1 and 2 meet in the final; MeanChamp = average seed of champion (lower is
+better); MeritR = Pearson correlation of seed strength with rounds advanced; Sched = share of
+seed pairs with monotone first-round difficulty; HalfImb% = seed-sum gap between bracket
+halves; LeftT% = titles won from the left half of the bracket.
+
+FAIRNESS ANALYSIS   contestants = 32   bracket slots = 32   trials = 20000   rng seed = 2026
+
+Seeding        Seed1%    TopQ%   S1&S2% MeanChamp   MeritR    Sched HalfImb%   LeftT%
+-------------------------------------------------------------------------------------
+Sequential      24.16    64.61     0.00      7.68    0.050    0.032    48.48    82.78
+Random          32.06    87.39     8.91      4.10    0.459    0.516     8.05    49.86
+Standard        35.95    92.51    19.84      3.36    0.639    1.000     0.00    56.66
+Segregated      33.19    79.48     0.00      5.60    0.249    0.484    48.48    84.81
+
+Title probability (%) by seed:
+Seeding           #1      #2      #3      #4      #5      #6      #7      #8
+----------------------------------------------------------------------------
+Sequential     24.16   10.97    7.96    5.38    5.67    4.19    3.54    2.73
+Random         32.06   16.89   11.80    8.64    6.23    4.61    3.96    3.20
+Standard       35.95   19.45   12.38    8.48    6.18    4.36    3.40    2.31
+Segregated     33.19   16.83   10.31    6.68    4.64    3.60    2.42    1.81
+
+Legend: Seed1% = top seed wins title; TopQ% = champion is in the top quarter of seeds;
+S1&S2% = seeds 1 and 2 meet in the final; MeanChamp = average seed of champion (lower is
+better); MeritR = Pearson correlation of seed strength with rounds advanced; Sched = share of
+seed pairs with monotone first-round difficulty; HalfImb% = seed-sum gap between bracket
+halves; LeftT% = titles won from the left half of the bracket.
+
+FAIRNESS ANALYSIS   contestants = 64   bracket slots = 64   trials = 20000   rng seed = 2026
+
+Seeding        Seed1%    TopQ%   S1&S2% MeanChamp   MeritR    Sched HalfImb%   LeftT%
+-------------------------------------------------------------------------------------
+Sequential      19.73    67.09     0.00     13.78    0.027    0.016    49.23    84.02
+Random          28.01    92.91     6.46      5.63    0.455    0.508     5.70    50.16
+Standard        31.35    96.56    15.20      4.42    0.639    1.000     0.00    55.47
+Segregated      29.09    84.91     0.00      8.47    0.245    0.492    49.23    87.18
+
+Title probability (%) by seed:
+Seeding           #1      #2      #3      #4      #5      #6      #7      #8
+----------------------------------------------------------------------------
+Sequential     19.73    8.98    6.30    4.46    4.50    3.41    2.60    2.15
+Random         28.01   15.31   10.05    7.45    5.92    4.92    4.17    3.32
+Standard       31.35   17.16   11.65    8.12    6.01    5.00    3.80    2.90
+Segregated     29.09   15.03   10.21    7.05    5.28    4.08    3.23    2.31
+
+Legend: Seed1% = top seed wins title; TopQ% = champion is in the top quarter of seeds;
+S1&S2% = seeds 1 and 2 meet in the final; MeanChamp = average seed of champion (lower is
+better); MeritR = Pearson correlation of seed strength with rounds advanced; Sched = share of
+seed pairs with monotone first-round difficulty; HalfImb% = seed-sum gap between bracket
+halves; LeftT% = titles won from the left half of the bracket.
+
+FAIRNESS ANALYSIS   contestants = 20   bracket slots = 32   trials = 20000   rng seed = 2026
+
+Seeding        Seed1%    TopQ%   S1&S2% MeanChamp   MeritR    Sched HalfImb%   LeftT%
+-------------------------------------------------------------------------------------
+Sequential      28.39    61.38     0.00      6.06    0.017    0.053    48.48    87.29
+Random          34.95    80.99    10.51      3.42    0.427    0.516     8.07    50.70
+Standard        39.60    87.22    24.95      2.83    0.718    1.000     0.00    57.10
+Segregated      37.84    80.12     0.00      4.13    0.001    0.663    48.48    90.68
+
+Title probability (%) by seed:
+Seeding           #1      #2      #3      #4      #5      #6      #7      #8
+----------------------------------------------------------------------------
+Sequential     28.39   12.57    8.90    5.36    6.15    4.38    3.50    2.37
+Random         34.95   18.73   12.06    8.88    6.37    4.70    3.59    2.71
+Standard       39.60   21.33   12.71    8.06    5.52    4.16    2.86    1.78
+Segregated     37.84   19.19   11.26    6.96    4.88    3.38    2.38    1.40
+
+Legend: Seed1% = top seed wins title; TopQ% = champion is in the top quarter of seeds;
+S1&S2% = seeds 1 and 2 meet in the final; MeanChamp = average seed of champion (lower is
+better); MeritR = Pearson correlation of seed strength with rounds advanced; Sched = share of
+seed pairs with monotone first-round difficulty; HalfImb% = seed-sum gap between bracket
+halves; LeftT% = titles won from the left half of the bracket.
